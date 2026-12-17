@@ -2,8 +2,7 @@
 # Vale para TODOS os sites publicados neste endereco:
 #   /tech-insights-blog/
 #   /homelab-infrastructure-server/
-#   /gcp-vertex-ai/
-# Nunca adicione Disallow aqui sem saber que ele atinge os tres de uma vez.
+# Nunca adicione Disallow aqui sem saber que ele atinge os dois de uma vez.
 
 User-agent: *
 Allow: /

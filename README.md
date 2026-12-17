@@ -23,9 +23,8 @@ O arquivo vale para **todos** os sites publicados neste endereco:
 
 - `/tech-insights-blog/`
 - `/homelab-infrastructure-server/`
-- `/gcp-vertex-ai/`
 
-Um `Disallow` escrito aqui atinge os tres de uma vez. Nunca adicione um sem ter certeza disso.
+Um `Disallow` escrito aqui atinge os dois de uma vez. Nunca adicione um sem ter certeza disso.
 
 ## Estrutura
 
