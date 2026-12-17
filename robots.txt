@@ -1,0 +1,11 @@
+# robots.txt da raiz de leonardodebs.github.io
+# Vale para TODOS os sites publicados neste endereco:
+#   /tech-insights-blog/
+#   /homelab-infrastructure-server/
+#   /gcp-vertex-ai/
+# Nunca adicione Disallow aqui sem saber que ele atinge os tres de uma vez.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://leonardodebs.github.io/tech-insights-blog/sitemap-posts.xml
